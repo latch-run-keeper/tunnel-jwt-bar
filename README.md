@@ -1,0 +1,1 @@
+Scans a directory glob for ssh tunnel JWT payloads and renders a minimal ASCII expiry bar chart, supporting -n for dry-run inspection.
